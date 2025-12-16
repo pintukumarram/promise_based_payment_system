@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Promise Based Payment System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>💳 Payment System</h1>
+
+    <!-- Balance Card -->
+    <div class="balance-card">
+      <p>Current Balance</p>
+      <h2>₹ <span id="balance">0</span></h2>
+    </div>
+
+    <!-- Input -->
+    <input type="number" id="amount" placeholder="Enter amount" />
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button id="depositBtn">Deposit</button>
+      <button id="withdrawBtn">Withdraw</button>
+    </div>
+
+    <!-- Status Message -->
+    <p id="status" class="status">Waiting for action...</p>
+    <hr />
+
+<h3>📜 Transaction History</h3>
+
+<ul id="history"></ul>
+
+<button id="downloadPdfBtn">⬇ Download PDF</button>
+
+  </div>
+
+  <!-- jsPDF CDN (CORRECT) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- Your script -->
+<script src="script.js"></script>
+
+</body>
+
+</html>
